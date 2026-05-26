@@ -1,0 +1,5 @@
+course_id,subject_code,subject_name,group_code,group_name,teacher_email
+MATH101-A,MATH101,Matemáticas Básicas,2024A,Grupo A 2024,prof.martinez@university.edu
+PHYS201-B,PHYS201,Física General,2024B,Grupo B 2024,prof.gonzalez@university.edu
+CHEM101-A,CHEM101,Química General,2024A,Grupo A 2024,prof.sanchez@university.edu
+BIO201-B,BIO201,Biología Celular,2024B,Grupo B 2024,prof.ramirez@university.edu

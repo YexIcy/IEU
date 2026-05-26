@@ -1,0 +1,20 @@
+{
+  "name": "vosk-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP bridge for Vosk speech recognition",
+  "scripts": {
+    "bootstrap": "node ./scripts/bootstrap-runtime.js",
+    "download:model:es": "node ./scripts/download-model.js --lang es",
+    "download:model:en": "node ./scripts/download-model.js --lang en-us",
+    "start": "node ./server.js",
+    "transcribe": "node ./scripts/transcribe-file.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "extract-zip": "^2.0.1",
+    "ffmpeg-static": "^5.3.0",
+    "zod": "^3.25.76"
+  }
+}

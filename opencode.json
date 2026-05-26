@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "excel-csv": {
+      "type": "local",
+      "command": [
+        "excel-csv-mcp-server"
+      ],
+      "enabled": true,
+      "timeout": 10000
+    },
+    "vosk-local": {
+      "type": "local",
+      "command": [
+        "node",
+        "./tools/vosk-mcp/server.js"
+      ],
+      "enabled": true,
+      "timeout": 120000
+    }
+  }
+}

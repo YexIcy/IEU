@@ -1,0 +1,12 @@
+student_id,course_id,grade_item,score
+2024001,MATH101-A,Examen Parcial 1,85.5
+2024001,MATH101-A,Tarea 1,92.0
+2024001,MATH101-A,Proyecto Final,88.0
+2024002,MATH101-A,Examen Parcial 1,78.0
+2024002,MATH101-A,Tarea 1,85.0
+2024002,MATH101-A,Proyecto Final,82.0
+2024003,PHYS201-B,Laboratorio 1,95.0
+2024003,PHYS201-B,Examen Final,87.5
+2024004,CHEM101-A,Práctica 1,90.0
+2024004,CHEM101-A,Examen Teórico,83.0
+2024005,BIO201-B,Informe de Investigación,88.5
